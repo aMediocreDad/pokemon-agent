@@ -1,0 +1,15 @@
+{
+  "displayName": "Pokemon Agent",
+  "description": "A comprehensive Pokemon information assistant that uses PokeAPI to retrieve and display Pokemon stats, search by type, and compare Pokemon. Features beautiful formatting with emojis and visual representations.",
+  "icon": {
+    "uri": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"
+  },
+  "adk_agent_definition": {
+    "tool_settings": {
+      "tool_description": "Pokemon information tools including stats lookup, type search, and Pokemon comparison using the PokeAPI"
+    },
+    "provisioned_reasoning_engine": {
+      "reasoning_engine": "<reasoning engine string>"
+    }
+  }
+}

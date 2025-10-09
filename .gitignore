@@ -11,3 +11,14 @@ wheels/
 
 # DOTENV
 .env
+
+# TF stuff
+.backup*
+.terraform/
+*.tfstate*
+deployment_metadata.json
+
+.cloudbuild/
+
+# AI Docs
+GEMINI.md
